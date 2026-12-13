@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ziming Fang (Eric) · Engineering portfolio</title>
+<meta name="description" content="Ziming Fang's engineering portfolio, exploring wireless communication, signal processing and data science.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:#f9faf6;color:#152338;font:17px/1.6 Arial,sans-serif;--blue:#214fca;--rule:#cdd4da}
+main,header,footer{width:min(1140px,89%);margin:auto}header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:24px}header{height:84px;border-bottom:1px solid var(--rule)}a{color:inherit;text-decoration:none}a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:5px}nav,footer{font-size:14px}header>a{display:flex;align-items:center;gap:10px;font-weight:bold;letter-spacing:-.4px}
+svg{display:block}h1,h2,h3,p,figure{margin:0}h1,h2{font:normal clamp(58px,7.6vw,106px)/1 Georgia,serif;letter-spacing:-.065em}h1{margin:23px 0 24px}h1 span{color:var(--blue);font-style:italic}h2{font-size:clamp(50px,5vw,74px);margin:18px 0}h3{font-size:21px;line-height:1.3;letter-spacing:-.5px;margin:12px 0}
+.label,figcaption{font:12px/1.45 Consolas,monospace;letter-spacing:1.4px;text-transform:uppercase;color:var(--blue)}.hero,.project{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;padding:68px 0}.hero p{max-width:470px;font-size:clamp(18px,1.6vw,23px);line-height:1.48;letter-spacing:-.45px}.hero a{display:inline-block;margin-top:28px;color:var(--blue);border-bottom:1px solid;padding-bottom:2px;font-size:15px}.hero a:hover{text-decoration:none}figure svg{width:100%;height:auto}figcaption{color:#536278;text-align:right;letter-spacing:.6px;font-size:11px}
+.divider{border-top:1px solid #1a2c41;padding-top:15px}.project{align-items:start;padding:42px 0 56px;grid-template-columns:.93fr 1.07fr}.project p{color:#36475a;max-width:480px}p+p{margin-top:16px}.chart{background:#eaf0fc;padding:30px 32px;border-radius:4px}.chart p{font-size:15px;line-height:1.5}.chart small{display:block;color:#425673;font-size:13px;margin-top:18px}button{font:inherit;font-size:14px;padding:8px 14px;background:none;color:#203655;cursor:pointer;border:1px solid #acbcd8;border-radius:3px}button[aria-pressed=true]{color:white;background:#214fca;border-color:#214fca}.tabs{display:flex;gap:6px;margin:21px 0}.bar{height:10px;margin:7px 0 16px;background:#d5dff2}.bar i{display:block;height:100%;background:var(--blue)}.chart .row{font-size:14px;gap:6px}.chart b{font-variant-numeric:tabular-nums}.chart .row:nth-of-type(4) i{background:#126e70}details{border-top:1px solid var(--rule);margin-top:24px;padding-top:12px;font-size:15px}summary{cursor:pointer;color:var(--blue);margin-bottom:10px}footer{border-top:1px solid var(--rule);padding:24px 0 42px;color:#4c5c6e}
+@media(max-width:780px){.hero,.project{display:block;padding:40px 0}.hero figure{margin:26px auto 0;max-width:480px}.chart{margin-top:22px;padding:22px 16px}nav{gap:12px}header{height:68px;gap:8px}header>a{font-size:15px}h1{font-size:clamp(48px,12vw,78px)}.label{font-size:11px}.hero p{font-size:18px}.tabs button{padding:7px 10px}footer{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<header id="top"><a href="#top"><svg width="34" height="30" viewBox="0 0 34 30" aria-hidden="true"><path stroke="#214fca" stroke-width="3" fill="none" d="M0 15h6l4-10 7 20 7-20 4 10h6"/></svg>Eric Fang</a><nav><a href="#work">Projects</a><a href="https://github.com/CtsuAd">GitHub ↗</a></nav></header>
+<main>
+<section class="hero"><div><div class="label">Engineering portfolio</div>
+<h1>Ziming <span>Fang</span></h1>
+<p>I’m Eric, an undergraduate interested in wireless communication, signal processing and data science.</p>
+<a href="#work">Explore my work &nbsp; ↓</a></div>
+<figure><svg viewBox="0 0 540 320" role="img" aria-label="Illustration of a family of waves with changing phase"><g id="waves" fill="none" stroke="#214fca" stroke-width="1.3"></g></svg><figcaption>Fig. 01 &nbsp; / &nbsp; Phase study · Illustration</figcaption></figure></section>
+<section id="work"><div class="row divider label"><span>Selected work</span><span>01 / Simulation</span></div>
+<div class="project"><div><div class="label">Digital communications · 2026</div>
+<h2>WaveLab</h2>
+<p>How fast can a transmitter send data when its last signal reading is already out of date?</p>
+<p>WaveLab simulates a wireless link from the first bit to the receiver’s decision. Six experiments compare modulation schemes, test OFDM in multipath channels and measure how delayed feedback changes transmission errors.</p>
+<details><summary>Methods and project credits</summary><p>The full study covers 433 configurations with ten runs each. The comparison shown here uses simulated Rayleigh fading at 18 dB average symbol SNR, perfect receiver channel knowledge and a 0.1% target bit error rate.</p><p>I set the project requirements. Codex implemented the simulator, ran the experiments and drafted the documentation. These are simulation results from an unpublished project.</p></details></div>
+<article class="chart"><div class="label">Experiment 06 &nbsp; / &nbsp; Bit error rate</div><h3>What changes after one time slot?</h3>
+<div class="tabs" role="group" aria-label="Feedback delay"><button aria-pressed="false">Instant feedback</button><button aria-pressed="true">One slot late</button></div>
+<div aria-live="polite" id="plot"></div>
+<small>Scale 0–0.4% &nbsp;·&nbsp; Lower is better &nbsp;·&nbsp; Target ≤ 0.1%</small>
+</article></div></section></main>
+<footer><span>© 2026 Ziming Fang</span><a href="#top">Back to top ↑</a></footer>
+<script>
+let svg='';
+for(let j=0;j<42;j++){
+ let d='';
+ for(let x=0;x<=540;x+=2){
+ const t=x/540,u=j/41;
+ const y=160+(u-.5)*44+Math.sin(Math.PI*t)**1.45*(108*Math.sin(t*9+u*3.9)+23*Math.cos(t*21-u*3));
+ d+=(x?'L':'M')+x+' '+y.toFixed(2);
+ }
+ svg+='<path d="'+d+'" opacity="'+(.4+.55*j/41)+'"/>';
+}
+document.querySelector('#waves').innerHTML=svg;
+const buttons=document.querySelectorAll('button');
+function show(late){
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===late));
+ const data=late?[.371625,.03908928]:[.01628038,.00894865];
+ document.querySelector('#plot').innerHTML=data.map((n,i)=>'<div class="row"><span>'+['Exact threshold','Histogram predictor'][i]+'</span><b>'+n.toFixed(4)+'%</b></div><div class="bar"><i style="width:'+n*250+'%;background:'+(i?'#137771':'#214fca')+'"></i></div>').join('')+'<p>'+(late?'Only the predictor meets the error target. It stays silent in 38.73% of slots, compared with 7.19% for the threshold rule.':'Both methods meet the error target. The threshold rule sends data in 92.81% of slots and the predictor in 92.33%.')+'</p>';
+}
+buttons.forEach((b,i)=>b.onclick=()=>show(i));show(1);
+</script>
+</html>
