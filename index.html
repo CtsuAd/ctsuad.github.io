@@ -21,10 +21,11 @@ svg{display:block}h1,h2,h3,p,figure{margin:0}h1,h2{font:normal clamp(58px,7.6vw,
 <a href="#work">Explore my work &nbsp; ↓</a></div>
 <figure><svg viewBox="0 0 540 320" role="img" aria-label="Illustration of a family of waves with changing phase"><g id="waves" fill="none" stroke="#214fca" stroke-width="1.3"></g></svg><figcaption>Fig. 01 &nbsp; / &nbsp; Phase study · Illustration</figcaption></figure></section>
 <section id="work"><div class="row divider label"><span>Selected work</span><span>01 / Simulation</span></div>
-<div class="project"><div><div class="label">Digital communications · 2026</div>
-<h2>WaveLab</h2>
+<div class="project" id="wavelab"><div><div class="label">Digital communications · 2026</div>
+<h2><a href="https://ctsuad.github.io/WaveLab/">WaveLab</a></h2>
 <p>How fast can a transmitter send data when its last signal reading is already out of date?</p>
 <p>WaveLab simulates a wireless link from the first bit to the receiver’s decision. Six experiments compare modulation schemes, test OFDM in multipath channels and measure how delayed feedback changes transmission errors.</p>
+<p style="display:flex;flex-wrap:wrap;gap:6px 22px"><a href="https://ctsuad.github.io/WaveLab/" style="color:var(--blue)">Open the signal lab ↗</a><a href="https://github.com/CtsuAd/WaveLab">Source &amp; results ↗</a></p>
 <details><summary>Methods and project credits</summary><p>The full study covers 433 configurations with ten runs each. The comparison shown here uses simulated Rayleigh fading at 18 dB average symbol SNR, perfect receiver channel knowledge and a 0.1% target bit error rate.</p><p>I set the project requirements. Codex implemented the simulator, ran the experiments and drafted the documentation. These are simulation results from an unpublished project.</p></details></div>
 <article class="chart"><div class="label">Experiment 06 &nbsp; / &nbsp; Bit error rate</div><h3>What changes after one time slot?</h3>
 <div class="tabs" role="group" aria-label="Feedback delay"><button aria-pressed="false">Instant feedback</button><button aria-pressed="true">One slot late</button></div>
